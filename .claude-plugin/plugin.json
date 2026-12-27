@@ -1,5 +1,10 @@
 {
   "name": "my-agents",
   "version": "0.2.0",
-  "description": "Focused personal agents for game dev, app coding, business ideas and research"
+  "description": "Focused Claude Code agents for game dev, app coding, business ideas and research",
+  "author": {
+    "name": "ekwal12"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ekwal12/agents"
 }

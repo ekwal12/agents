@@ -1,6 +1,20 @@
 # my-agents
 
-A personal Claude Code plugin.
+Focused agents for [Claude Code](https://code.claude.com/docs), including a Roblox bug hunt that tries to disprove every bug before reporting it.
+
+## Install
+
+Run these two commands inside Claude Code:
+
+```
+/plugin marketplace add ekwal12/agents
+```
+
+```
+/plugin install my-agents@my-agents-marketplace
+```
+
+## Agents
 
 | Agent | What it does | Can change files? |
 |---|---|---|
@@ -20,3 +34,7 @@ Ask for one by name, for example: "Use the game-reviewer agent on PlayerControll
 Run `/my-agents:bug-hunt`, or `/my-agents:bug-hunt shop` for one part. It needs your scripts as files, for example through Rojo.
 
 Install the free [Luau command-line tool](https://github.com/luau-lang/luau/releases) if you want bugs proven by running code. Without it, findings are marked "likely" instead of "confirmed".
+
+## License
+
+MIT

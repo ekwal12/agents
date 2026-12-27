@@ -105,7 +105,7 @@ Run `/my-agents:duo` with a goal, for example `/my-agents:duo make sign-up faste
 
 ## Train the agents
 
-Run `/my-agents:agent-trainer` with what you want, for example `new: agent that checks my Discord posts`, `rebuild game-reviewer` or `self`. It writes tests first, changes one thing at a time, and keeps a change only if the scores go up. If Astra is connected, it writes extra test cases and suggests fixes too, and the scores decide whose ideas stay. That sends the agent's prompt, sample cases and failed answers to OpenAI; add "no astra" to skip it. It asks before publishing. Testing uses a lot of your Claude limit. The tests live in `evals/`.
+Run `/my-agents:agent-trainer` with what you want, for example `new: agent that checks my Discord posts`, `rebuild game-reviewer` or `self`. It writes tests first, changes one thing at a time, and keeps a change only if the scores go up. If Astra is connected, it writes extra test cases and suggests fixes too, and the scores decide whose ideas stay. That sends the agent's prompt, sample cases and failed answers to OpenAI; add "no astra" to skip it. Add `quick` for one small fix. Tell it what an agent got wrong and that case becomes a permanent test. It asks before publishing unless you have told it to work without asking, and it always asks before giving an agent more tools or deleting one. Testing uses a lot of your Claude limit. The tests live in `evals/`.
 
 ## Teach them your style
 

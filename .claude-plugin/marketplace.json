@@ -10,7 +10,7 @@
     {
       "name": "my-agents",
       "source": "./",
-      "description": "Focused Claude Code agents for game dev, app coding, business ideas and research"
+      "description": "Claude Code agents for code, websites, apps, games, design, research and business ideas"
     }
   ]
 }

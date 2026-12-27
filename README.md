@@ -1,6 +1,6 @@
 # my-agents
 
-Focused agents for [Claude Code](https://code.claude.com/docs), including a Roblox bug hunt that tries to disprove every bug before reporting it.
+Agents for [Claude Code](https://code.claude.com/docs) that help with code, websites, apps, games, design, research and business ideas.
 
 ## Install
 
@@ -14,20 +14,40 @@ Run these two commands inside Claude Code:
 /plugin install my-agents@my-agents-marketplace
 ```
 
-## Agents
+## What is inside
 
-| Agent | What it does | Can change files? |
-|---|---|---|
-| game-reviewer | Reviews Unity, Unreal and Roblox code | No |
-| code-checker | Finds bugs, and code that can be shorter or faster | No |
-| test-runner | Runs tests and explains failures | Told not to, but it can run commands |
-| security-checker | Looks for security holes in app code | No |
-| roblox-bug-hunter | Deep bug hunt in one system of a Roblox game | No |
-| bug-verifier | Tries to disprove each reported bug | Told not to, but it can run commands |
-| designer | Designs and builds Roblox UI | Yes, UI files |
-| ai-spotter | Reacts like a 16-year-old who spots AI slop in Roblox UI, images and text, and helps make it unique | No |
-| idea-checker | Tests an idea against competitors and evidence | No |
-| source-checker | Researches and fact-checks with links | No |
+**Any code**
+
+| Name | What it does |
+|---|---|
+| code-checker | Finds bugs, and code that can be shorter or faster |
+| test-runner | Runs tests and explains failures |
+| security-checker | Looks for security holes in web and app code |
+| `/my-agents:duo` | Claude and OpenAI's Astra plan, argue and build together |
+
+**Design**
+
+| Name | What it does |
+|---|---|
+| designer | Designs and builds website, app and game screens |
+| ai-spotter | Reacts like a 16-year-old who spots AI slop in designs, images and text |
+| `/my-agents:design` | designer, Astra and ai-spotter working as a team |
+
+**Ideas and research**
+
+| Name | What it does |
+|---|---|
+| idea-checker | Tests an idea against competitors and evidence |
+| source-checker | Researches and fact-checks with links |
+
+**Games**
+
+| Name | What it does |
+|---|---|
+| game-reviewer | Reviews Unity, Unreal and Roblox code |
+| `/my-agents:bug-hunt` | Full bug hunt across a Roblox game, using roblox-bug-hunter and bug-verifier |
+
+Only designer and duo are meant to change your files. test-runner and bug-verifier can run commands but are told not to edit your project. The rest can only read.
 
 Ask for one by name, for example: "Use the game-reviewer agent on PlayerController.cs".
 
@@ -37,11 +57,11 @@ Run `/my-agents:bug-hunt`, or `/my-agents:bug-hunt shop` for one part. Add `max`
 
 Install the free [Luau command-line tool](https://github.com/luau-lang/luau/releases) if you want bugs proven by running code. Without it, findings are marked "likely" instead of "confirmed".
 
-## Design a Roblox screen
+## Design a screen
 
 *New and still being tested.*
 
-Run `/my-agents:design` and say what you want, for example `/my-agents:design bait shop for my fishing game`. Three helpers work together:
+Run `/my-agents:design` and say what you want, for example `/my-agents:design home page for my bakery` or `/my-agents:design bait shop for my fishing game`. Three helpers work together:
 
 1. **designer** builds the screen.
 2. **GPT-6.3 Astra** at max effort gives a second opinion.
@@ -53,11 +73,11 @@ Astra is optional. It needs OpenAI's [Codex CLI](https://github.com/openai/codex
 
 *New and still being tested.*
 
-Run `/my-agents:duo` with a goal, for example `/my-agents:duo make trading safe from scams`. Claude and Astra plan separately, argue about it, then Claude builds it, Astra reviews it and the bug agents check it. Needs Codex, as above, and script files on disk, for example through Rojo. It sends the scripts it needs to OpenAI and uses both your Claude and OpenAI limits.
+Run `/my-agents:duo` with a goal, for example `/my-agents:duo make sign-up faster` or `/my-agents:duo make trading safe from scams`. Claude and Astra plan separately, argue about it, then Claude builds it, Astra reviews it and checking agents test it. Needs Codex, as above. Roblox scripts must be files on disk, for example through Rojo. It sends the files it needs to OpenAI and uses both your Claude and OpenAI limits.
 
 ## Teach them your style
 
-Put a `my-style.md` file in your project with your phrases, jokes, game colours, fonts and theme. designer and ai-spotter read it each time and match it. You can ask Claude to add to the file whenever you like or reject a suggestion.
+Put a `my-style.md` file in your project with your phrases, jokes, colours, fonts and theme. designer and ai-spotter read it each time and match it. You can ask Claude to add to the file whenever you like or reject a suggestion.
 
 ## License
 

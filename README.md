@@ -73,7 +73,7 @@ It works out what you mean, picks the right agent, writes a proper prompt and st
 
 | Name | What it does |
 |---|---|
-| `/my-agents:agent-trainer` | Makes new agents and rebuilds old ones by testing them; can improve itself the same way *(new, still being tested)* |
+| `/my-agents:agent-trainer` | Makes new agents and rebuilds old ones by testing them; can improve itself the same way *(tested on small examples)* |
 
 Only designer and duo are meant to change your files, new-repo can create GitHub repos and upload to them, and agent-trainer edits agent files on a separate branch. test-runner and bug-verifier can run commands but are told not to edit your project. The rest can only read.
 

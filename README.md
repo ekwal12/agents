@@ -18,3 +18,5 @@ Ask for one by name, for example: "Use the game-reviewer agent on PlayerControll
 ## Full Roblox bug hunt
 
 Run `/my-agents:bug-hunt`, or `/my-agents:bug-hunt shop` for one part. It needs your scripts as files, for example through Rojo.
+
+Install the free [Luau command-line tool](https://github.com/luau-lang/luau/releases) if you want bugs proven by running code. Without it, findings are marked "likely" instead of "confirmed".

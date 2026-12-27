@@ -14,6 +14,16 @@ Run these two commands inside Claude Code:
 /plugin install my-agents@my-agents-marketplace
 ```
 
+## Only want one part?
+
+`my-agents` has everything. Each group also has its own repo, so you can install just that one. Do not install both, or you get every agent twice.
+
+- [code-tools](https://github.com/ekwal12/code-tools): bugs, tests, security, prompts, making repos and training agents
+- [design-team](https://github.com/ekwal12/design-team): designing screens and catching AI slop
+- [game-tools](https://github.com/ekwal12/game-tools): game reviews and the Roblox bug hunt
+- [research-tools](https://github.com/ekwal12/research-tools): checking ideas and facts
+- [ai-duo](https://github.com/ekwal12/ai-duo): Claude and Astra working together
+
 ## Start here
 
 Not sure which one to use? Type anything, as messy as you like:

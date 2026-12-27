@@ -14,6 +14,16 @@ Run these two commands inside Claude Code:
 /plugin install my-agents@my-agents-marketplace
 ```
 
+## Start here
+
+Not sure which one to use? Type anything, as messy as you like:
+
+```
+/my-agents:prompt yo my shop thing is kinda broken idk ppl get stuff free??
+```
+
+It works out what you mean, picks the right agent, writes a proper prompt and starts it. Add "just write it" to get only the prompt, for example to use in another AI.
+
 ## What is inside
 
 **Any code**
@@ -60,7 +70,7 @@ Install the free [Luau command-line tool](https://github.com/luau-lang/luau/rele
 
 ## Design a screen
 
-*New and still being tested.*
+*Tested on small sample projects. The Astra step was tested with a stand-in, not yet with the real model.*
 
 Run `/my-agents:design` and say what you want, for example `/my-agents:design home page for my bakery` or `/my-agents:design bait shop for my fishing game`. Three helpers work together:
 
@@ -72,7 +82,7 @@ Astra is optional. It needs OpenAI's [Codex CLI](https://github.com/openai/codex
 
 ## Claude and Astra working together
 
-*New and still being tested.*
+*Tested on small sample projects. The Astra step was tested with a stand-in, not yet with the real model.*
 
 Run `/my-agents:duo` with a goal, for example `/my-agents:duo make sign-up faster` or `/my-agents:duo make trading safe from scams`. Claude and Astra plan separately, argue about it, then Claude builds it, Astra reviews it and checking agents test it. Needs Codex, as above. Roblox scripts must be files on disk, for example through Rojo. It sends the files it needs to OpenAI and uses both your Claude and OpenAI limits.
 

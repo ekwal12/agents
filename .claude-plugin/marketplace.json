@@ -1,0 +1,12 @@
+{
+  "name": "my-agents-marketplace",
+  "owner": { "name": "Personal" },
+  "metadata": { "description": "Personal Claude Code plugins" },
+  "plugins": [
+    {
+      "name": "my-agents",
+      "source": "./",
+      "description": "Focused personal agents for game dev, app coding, business ideas and research"
+    }
+  ]
+}

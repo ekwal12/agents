@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: bug-verifier-false
+tags: [core, hard]
+context:
+  scaffold_script: fixture.sh

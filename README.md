@@ -24,6 +24,7 @@ Run these two commands inside Claude Code:
 | test-runner | Runs tests and explains failures |
 | security-checker | Looks for security holes in web and app code |
 | `/my-agents:duo` | Claude and OpenAI's Astra plan, argue and build together |
+| `/my-agents:new-repo` | Creates GitHub repos with your own sign-in, after you say yes |
 
 **Design**
 
@@ -47,7 +48,7 @@ Run these two commands inside Claude Code:
 | game-reviewer | Reviews Unity, Unreal and Roblox code |
 | `/my-agents:bug-hunt` | Full bug hunt across a Roblox game, using roblox-bug-hunter and bug-verifier |
 
-Only designer and duo are meant to change your files. test-runner and bug-verifier can run commands but are told not to edit your project. The rest can only read.
+Only designer and duo are meant to change your files, and new-repo can create GitHub repos and upload to them. test-runner and bug-verifier can run commands but are told not to edit your project. The rest can only read.
 
 Ask for one by name, for example: "Use the game-reviewer agent on PlayerController.cs".
 

@@ -32,7 +32,7 @@ Ask for one by name, for example: "Use the game-reviewer agent on PlayerControll
 
 ## Full Roblox bug hunt
 
-Run `/my-agents:bug-hunt`, or `/my-agents:bug-hunt shop` for one part. Add `max`, as in `/my-agents:bug-hunt max`, for more hunters and repeat rounds; it uses much more of your Claude limit. It needs your scripts as files, for example through Rojo.
+Run `/my-agents:bug-hunt`, or `/my-agents:bug-hunt shop` for one part. Add `max`, as in `/my-agents:bug-hunt max`, for more hunters and repeat rounds; it uses much more of your Claude limit and is still being tested. It needs your scripts as files, for example through Rojo.
 
 Install the free [Luau command-line tool](https://github.com/luau-lang/luau/releases) if you want bugs proven by running code. Without it, findings are marked "likely" instead of "confirmed".
 

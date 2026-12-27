@@ -58,7 +58,13 @@ It works out what you mean, picks the right agent, writes a proper prompt and st
 | game-reviewer | Reviews Unity, Unreal and Roblox code |
 | `/my-agents:bug-hunt` | Full bug hunt across a Roblox game, using roblox-bug-hunter and bug-verifier |
 
-Only designer and duo are meant to change your files, and new-repo can create GitHub repos and upload to them. test-runner and bug-verifier can run commands but are told not to edit your project. The rest can only read.
+**Making agents**
+
+| Name | What it does |
+|---|---|
+| `/my-agents:agent-trainer` | Makes new agents and rebuilds old ones by testing them; can improve itself the same way *(new, still being tested)* |
+
+Only designer and duo are meant to change your files, new-repo can create GitHub repos and upload to them, and agent-trainer edits agent files on a separate branch. test-runner and bug-verifier can run commands but are told not to edit your project. The rest can only read.
 
 Ask for one by name, for example: "Use the game-reviewer agent on PlayerController.cs".
 
@@ -85,6 +91,10 @@ Astra is optional. It needs OpenAI's [Codex CLI](https://github.com/openai/codex
 *Tested on small sample projects. The Astra step was tested with a stand-in, not yet with the real model.*
 
 Run `/my-agents:duo` with a goal, for example `/my-agents:duo make sign-up faster` or `/my-agents:duo make trading safe from scams`. Claude and Astra plan separately, argue about it, then Claude builds it, Astra reviews it and checking agents test it. Needs Codex, as above. Roblox scripts must be files on disk, for example through Rojo. It sends the files it needs to OpenAI and uses both your Claude and OpenAI limits.
+
+## Train the agents
+
+Run `/my-agents:agent-trainer` with what you want, for example `new: agent that checks my Discord posts`, `rebuild game-reviewer` or `self`. It writes tests first, changes one thing at a time, and keeps a change only if the scores go up. It asks before publishing. Testing uses a lot of your Claude limit. The tests live in `evals/`.
 
 ## Teach them your style
 

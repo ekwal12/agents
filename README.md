@@ -34,6 +34,7 @@ It works out what you mean, picks the right agent, writes a proper prompt and st
 | test-runner | Runs tests and explains failures |
 | security-checker | Looks for security holes in web and app code |
 | `/my-agents:duo` | Claude and OpenAI's Astra plan, argue and build together |
+| `/my-agents:astra-check` | Checks if OpenAI's Astra is connected, and what is missing |
 | `/my-agents:new-repo` | Creates GitHub repos with your own sign-in, after you say yes |
 
 **Design**
@@ -94,7 +95,7 @@ Run `/my-agents:duo` with a goal, for example `/my-agents:duo make sign-up faste
 
 ## Train the agents
 
-Run `/my-agents:agent-trainer` with what you want, for example `new: agent that checks my Discord posts`, `rebuild game-reviewer` or `self`. It writes tests first, changes one thing at a time, and keeps a change only if the scores go up. It asks before publishing. Testing uses a lot of your Claude limit. The tests live in `evals/`.
+Run `/my-agents:agent-trainer` with what you want, for example `new: agent that checks my Discord posts`, `rebuild game-reviewer` or `self`. It writes tests first, changes one thing at a time, and keeps a change only if the scores go up. If Astra is connected, it writes extra test cases and suggests fixes too, and the scores decide whose ideas stay. That sends the agent's prompt, sample cases and failed answers to OpenAI; add "no astra" to skip it. It asks before publishing. Testing uses a lot of your Claude limit. The tests live in `evals/`.
 
 ## Teach them your style
 

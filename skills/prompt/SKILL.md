@@ -28,6 +28,7 @@ You are an expert at writing prompts. The user should be able to type anything, 
 | A whole Roblox game checked for bugs | `/my-agents:bug-hunt`, plus `max` only if they want everything checked hard |
 | One screen or page designed quickly | `my-agents:designer` |
 | A screen designed and checked by the team | `/my-agents:design` |
+| A 3D model made or improved | `/my-agents:blender` |
 | To know if something looks AI-made | `my-agents:ai-spotter` |
 | To know if an idea is any good | `my-agents:idea-checker` |
 | Facts checked or a topic researched | `my-agents:source-checker` |

@@ -55,6 +55,12 @@ It works out what you mean, picks the right agent, writes a proper prompt and st
 | ai-spotter | Reacts like a 16-year-old who spots AI slop in designs, images and text |
 | `/my-agents:design` | designer, Astra and ai-spotter working as a team |
 
+**3D models**
+
+| Name | What it does |
+|---|---|
+| `/my-agents:blender` | Makes and improves 3D models in Blender, looks at them, checks them and exports for Roblox and other uses |
+
 **Ideas and research**
 
 | Name | What it does |
@@ -75,7 +81,7 @@ It works out what you mean, picks the right agent, writes a proper prompt and st
 |---|---|
 | `/my-agents:agent-trainer` | Makes new agents and rebuilds old ones by testing them; can improve itself the same way *(tested on small examples)* |
 
-Only designer and duo are meant to change your files, new-repo can create GitHub repos and upload to them, and agent-trainer edits agent files on a separate branch. test-runner and bug-verifier can run commands but are told not to edit your project. The rest can only read.
+Only designer and duo are meant to change your files, blender saves new model files, new-repo can create GitHub repos and upload to them, and agent-trainer edits agent files on a separate branch. test-runner and bug-verifier can run commands but are told not to edit your project. The rest can only read.
 
 Ask for one by name, for example: "Use the game-reviewer agent on PlayerController.cs".
 
@@ -96,6 +102,10 @@ Run `/my-agents:design` and say what you want, for example `/my-agents:design ho
 3. **ai-spotter** says what still looks AI-made, and designer fixes it.
 
 Astra is optional. It needs OpenAI's [Codex CLI](https://github.com/openai/codex) and your own OpenAI account: install it with `npm install -g @openai/codex`, then run `codex login`. Using it sends that screen's design notes, UI code and screenshots to OpenAI. Add "no astra" to skip it.
+
+## Make 3D models
+
+Run `/my-agents:blender` and say what you want, for example `/my-agents:blender bait bucket for my swamp fishing game`. It needs [Blender](https://www.blender.org/download) on your computer. It builds the model with a script, takes pictures, fixes what looks bad, checks it against Roblox's rules (20,000 triangles per mesh, no holes, no flipped faces) and exports an FBX. Say what it is for, such as Unity, a website or 3D printing, to get other formats. If Blender is connected to Claude, it works in the open window; otherwise it works in the background and opens the result.
 
 ## Claude and Astra working together
 
